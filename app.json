@@ -1,15 +1,19 @@
 {
   "expo": {
-    "name": "AhmedSalamaApp",
-    "slug": "AhmedSalamaApp",
+    "name": "YouNews",
+    "slug": "YouNews",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "ahmedsalamaapp",
+    "scheme": "younews",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ahmedsalama480.YouNews",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -38,11 +42,18 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "140feacf-f1a7-40b1-8051-b497f401dcd1"
+      }
     }
   }
 }
